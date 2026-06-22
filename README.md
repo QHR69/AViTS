@@ -12,6 +12,3 @@ This repository contains the code for AViTS. Our method introduces an Adaptive S
 
 ## 🚀 Todo / Roadmap
 - [ ] Release core inference code (PyTorch)
-- [ ] Release pre-trained model weights
-- [ ] Release training scripts
-- [ ] Provide evaluation pipeline
